@@ -645,8 +645,4 @@ INSERT INTO `pret` VALUES (null,'47','19','2013-06-20','2013-07-04','2013-06-29'
 INSERT INTO `pret` VALUES (null,'47','19','2013-09-25','2013-10-09','2013-09-30'); 
 INSERT INTO `pret` VALUES (null,'47','20','2013-07-13','2013-07-27','2013-07-21'); 
 INSERT INTO `pret` VALUES (null,'47','20','2013-10-04','2013-10-18',NULL); 
-INSERT INTO `pret` VALUES (null,'48','17','2013-10-15','2013-10-29',NULL); 
-
-
-
-        
+INSERT INTO `pret` VALUES (null,'48','17','2013-10-15','2013-10-29',NULL);         

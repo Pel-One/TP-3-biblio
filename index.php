@@ -46,17 +46,32 @@
     <header class="pb-3 mb-4 border-bottom">
               <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
           <div class="container-fluid">
-            <a class="navbar-brand" href="#">Navbar</a>
+            <a class="navbar-brand" href="#">Ma Bibliothèque</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
               <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarColor02">
               <ul class="navbar-nav me-auto">
                 <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Gestion des genres</a>
+                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-book-bookmark"></i> Gestion des genres</a>
                   <div class="dropdown-menu">
                     <a class="dropdown-item" href="#">Listes des genres</a>
                     <a class="dropdown-item" href="#">Ajouter un genre</a>
+                  </div>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-people-line"></i> Gestion des auteurs</a>
+                  <div class="dropdown-menu">
+                    <a class="dropdown-item" href="#">Listes des auteurs</a>
+                    <a class="dropdown-item" href="#">Ajouter un auteur</a>
+                    <a class="dropdown-item" href="#">rechercher un auteur</a>
+                  </div>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-font-awesome"></i> Gestion des nationalités</a>
+                  <div class="dropdown-menu">
+                    <a class="dropdown-item" href="#">Listes des nationalités</a>
+                    <a class="dropdown-item" href="#">Ajouter une nationalités</a>
                   </div>
                 </li>
               </ul>
@@ -110,7 +125,7 @@
               <div class="card bg-light mb-3" style="max-width: 20rem;">
     
                     <div class="card-header">Header</div>
-                    <div class="card-body">v
+                    <div class="card-body">
                         <h4 class="card-title">Light card title</h4>
                         <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
                     </div>
@@ -135,6 +150,6 @@
 </footer>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
-    
+    <script src="https://kit.fontawesome.com/c853f08a25.js" crossorigin="anonymous"></script>
   </body>
 </html>
