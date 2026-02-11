@@ -1,4 +1,3 @@
-
 CREATE TABLE `nationalite` (
   `num` int(8) NOT NULL auto_increment,
   `libelle` varchar(50) NOT NULL default '',
