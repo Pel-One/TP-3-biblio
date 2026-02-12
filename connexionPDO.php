@@ -1,8 +1,8 @@
 <?php
-$hostnom = 'host=localhost';
+$hostnom = 'host=btssio.dedyn.io';
 $usernom = 'JAMAL';
-$password = 'Abdel-250';
-$bdd = 'biblio';
+$password = '27032006';
+$bdd = 'JAMAL_TP3_PHP';
 
 try {
     $monPdo = new PDO("mysql:$hostnom;dbname=$bdd;charset=utf8", $usernom, $password);
