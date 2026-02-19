@@ -1,12 +1,19 @@
 <?php include 'header.php';
 include 'connexionPDO.php';
+$action=$_GET['action'];
 $num=$_POST['num'];
 $libelle=$_POST['libelle'];
 
+if($action=="Modifier"){
 $req=$monPdo->prepare("UPDATE nationalite SET libelle=:libelle WHERE num=:num");
 $req->bindParam(':num', $num);
 $req->bindParam(':libelle', $libelle);
+} else {
+    $req=$monPdo->prepare("INSERT INTO nationalite(libelle) VALUES(:libelle)");
+    $req->bindParam(':libelle', $libelle);
+}
 $nb=$req->execute();
+$message = $action == "Modifier" ? "modifiée avec succès" : "ajoutée avec succès";
 
 echo '<div class="container mt-5">';
 echo '<div class="row">
@@ -14,11 +21,11 @@ echo '<div class="row">
 
 if($nb==1){
     echo '<div class="alert alert-success" role="alert">
-    La nationalité a été modifiée avec succès
+    La nationalité a bien été '.$message.'
     </div>';
 }else{
     echo '<div class="alert alert-danger" role="alert">
-    Erreur lors de la modification de la nationalité
+    La nationalité n\'a pas été '.$message.'
     </div>';
 }
 ?>

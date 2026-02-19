@@ -67,7 +67,7 @@
                   <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-font-awesome"></i> Gestion des nationalités</a>
                   <div class="dropdown-menu">
                     <a class="dropdown-item" href="ListeNationalite.php">Listes des nationalités</a>
-                    <a class="dropdown-item" href="formAjoutNationalite.php">Ajouter une nationalités</a>
+                    <a class="dropdown-item" href="formNationalite.php">Ajouter une nationalités</a>
                   </div>
                 </li>
               </ul>
