@@ -1,6 +1,6 @@
 <?php include 'header.php';
 include 'connexionPDO.php';
-$action=$_GET['action'];
+$action = isset($_GET['action']) ? $_GET['action'] : 'Ajouter';
 if($action=="Modifier"){
     include 'connexionPDO.php';
     $num=$_GET['num'];

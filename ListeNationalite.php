@@ -1,9 +1,21 @@
 <?php include 'header.php';
 include 'connexionPDO.php';
-$req=$monPdo->prepare("SELECT * FROM nationalite");
+$req=$monPdo->prepare("SELECT n.num, n.libelle, c.libelle FROM nationalite n, continent c WHERE n.numContinent = c.num");
 $req->setFetchMode(PDO::FETCH_OBJ);
 $req->execute();
 $lesNationalites=$req->fetchAll();
+
+if(!empty($_SESSION['message'])){
+    $mesMessages = $_SESSION['message'];
+    foreach($mesMessages as $key => $message){
+      echo '<div class="container pt-5">
+              <div class="alert alert-' . $key . ' alert-dismissible fade show" role="alert">'.$message.'
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+              </div>
+            </div>';
+    }
+    $_SESSION['message'] = [];
+}
 ?>
 
 <body>
@@ -38,4 +50,4 @@ $lesNationalites=$req->fetchAll();
 </table>
 </div>
 
-  <?php include 'footer.php'; ?>
+<?php include 'footer.php'; ?>
